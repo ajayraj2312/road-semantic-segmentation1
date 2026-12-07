@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# Streamlit / local secrets
+.streamlit/secrets.toml
+
+# Model / dataset caches
+.cache/
+models/
+*.pt
+*.pth
+*.onnx
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
+
+# Outputs
+outputs/
+*.log
